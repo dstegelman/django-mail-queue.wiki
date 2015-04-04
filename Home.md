@@ -1,3 +1,3 @@
 Welcome to the django-mail-queue wiki!
 
-[Roadmap|roadmap]
+[Roadmap](https://github.com/dstegelman/django-mail-queue/wiki/Roadmap)
